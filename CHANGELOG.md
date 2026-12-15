@@ -2,6 +2,12 @@
 
 Les versions suivent le numéro affiché dans l'application (pastille en haut à gauche).
 
+## 1.50.0 — Cours : leçon 9 « Fiche d'écoute : tutoyer, vouvoyer, dire juste ou faux »
+
+- **Leçon 9** (24 novembre) : le vocabulaire de la fiche d'écoute « An der Cafeteria vum INL » (vocabulaire seulement : le texte à trous et son corrigé ne sont pas repris). Dire son prénom (heeschen), se tutoyer (duzen) ou se vouvoyer (dierzen), « Gell ? », richteg et falsch, allen zwee, d'nächst Joer / elo, och (aussi) et nach (encore).
+- **Six mots ajoutés au vocabulaire général** (v481 à v486 : heeschen, duzen, dierzen, richteg, falsch, gell), avec leur phrase à trous ; ils entrent dans les révisions espacées.
+- Traductions françaises et phrases à trous validées par l'utilisateur ; la règle du n est appliquée (heesche Markus, heeschen Isabel).
+
 ## 1.49.1 — Leçon 8 : précision sur le « n » barré
 
 - La note du tableau « Dire à quel point on parle ou comprend » précise : dans les tableaux, un « n » barré = un n qui tombe (on ne l’écrit pas, on ne le prononce pas). La règle UNITED ZOHA ne change pas.
