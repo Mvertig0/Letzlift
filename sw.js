@@ -11,7 +11,7 @@
  */
 'use strict';
 
-const VERSION = '1.50.0';
+const VERSION = '1.51.0';
 const SHELL_CACHE = 'letzlift-shell-v' + VERSION;
 
 // Chemins relatifs à l'emplacement de sw.js (fonctionne à la racine ou sous /Letzlift/).
@@ -33,6 +33,8 @@ const SHELL = [
   'data/course/lesson-07.js',
   'data/course/lesson-08.js',
   'data/course/lesson-09.js',
+  'data/course/lesson-10.js',
+  'data/course/lesson-11.js',
   'data/voyage.js',
   'js/lib/dates.js',
   'js/lib/srs.js',
