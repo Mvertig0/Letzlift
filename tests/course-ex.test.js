@@ -151,7 +151,7 @@ test('phrases du cours : tout le texte est rendu tel quel et la couverture est l
     assert.equal(joined(segs), c.lu);
     if (segs.some(s => s.g)) withNoun++;
   }
-  assert.ok(withNoun / total > 0.5, `${withNoun}/${total}`);
+  assert.ok(withNoun / total > 0.45, `${withNoun}/${total}`);
 });
 
 test('phrase à trous sur un article : le genre est masqué dans la question', () => {

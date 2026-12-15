@@ -2,6 +2,14 @@
 
 Les versions suivent le numéro affiché dans l'application (pastille en haut à gauche).
 
+## 1.51.0 — Cours : leçons 10 et 11 (domicile, travail, parler de soi)
+
+- **Leçon 10** (1er décembre) : « Wou wunnt … ? » et « Wou schafft … ? », les prépositions de lieu (an / a, zu, op, bei), et les conjugaisons complètes de sinn, kommen, wunnen et schaffen. Les pays et « Vu wou kënnt … ? » restent dans la leçon 6.
+- **Leçon 11** (8 décembre) : ce que la version du 8 décembre de la fiche ajoute : humeur (frou, traureg, hongereg, duuschtereg), annoncer qu'on arrive, habiter eleng ou mat quelqu'un, dans quoi (an engem …), parler de son travail (gär, vill, ni vun doheem aus).
+- **Quinze mots ajoutés au vocabulaire général** (v487 à v501), existence et genre contrôlés dans le LOD (lod.lu) ; ils entrent dans les révisions espacées. « Mailand » n'est pas dans le LOD : la forme du document est conservée.
+- Règle du n appliquée aux phrases (ech wunne mat …, ech schaffe vill, ech komme geschwënn).
+- Test de couverture des genres dans les phrases du cours : seuil ramené de 50 % à 45 %, car les deux leçons contiennent beaucoup de phrases sans nom.
+
 ## 1.50.0 — Cours : leçon 9 « Fiche d'écoute : tutoyer, vouvoyer, dire juste ou faux »
 
 - **Leçon 9** (24 novembre) : le vocabulaire de la fiche d'écoute « An der Cafeteria vum INL » (vocabulaire seulement : le texte à trous et son corrigé ne sont pas repris). Dire son prénom (heeschen), se tutoyer (duzen) ou se vouvoyer (dierzen), « Gell ? », richteg et falsch, allen zwee, d'nächst Joer / elo, och (aussi) et nach (encore).
