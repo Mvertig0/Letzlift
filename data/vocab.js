@@ -564,4 +564,10 @@ const VOCAB = [
   {id:'v478', lu:"Euro", fr:"euro", sentence:"Dat kascht dräi ___.", sentenceFr:"Ça coûte trois euros.", cat:'Divers', g:'m', note:"Invariable après un chiffre : dräi Euro."},
   {id:'v479', lu:"Cent", fr:"centime", sentence:"Dat kascht fofzeg ___.", sentenceFr:"Ça coûte cinquante centimes.", cat:'Divers', g:'m', note:"Invariable après un chiffre : fofzeg Cent."},
   {id:'v480', lu:"Präis", fr:"prix", sentence:"De ___ ass ze héich.", sentenceFr:"Le prix est trop élevé.", cat:'Divers', g:'m'},
+  {id:'v481', lu:'heeschen', fr:"s'appeler", sentence:'Ech ___ Markus.', sentenceFr:"Je m'appelle Markus.", cat:'Verbes'},
+  {id:'v482', lu:'duzen', fr:'tutoyer', sentence:'Komm, mir ___ eis!', sentenceFr:'Viens, tutoyons-nous !', cat:'Verbes'},
+  {id:'v483', lu:'dierzen', fr:'vouvoyer', sentence:'Mir ___ eis net.', sentenceFr:'Nous ne nous vouvoyons pas.', cat:'Verbes'},
+  {id:'v484', lu:'richteg', fr:'juste, correct', sentence:'Dat ass ___, oder?', sentenceFr:"C'est juste, non ?", cat:'Adjectifs'},
+  {id:'v485', lu:'falsch', fr:'faux', sentence:'Nee, dat ass ___.', sentenceFr:"Non, c'est faux.", cat:'Adjectifs'},
+  {id:'v486', lu:'gell', fr:"n'est-ce pas ?", sentence:'Dat ass richteg, ___?', sentenceFr:"C'est juste, n'est-ce pas ?", cat:'Divers'},
 ];
