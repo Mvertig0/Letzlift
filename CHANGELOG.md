@@ -6,7 +6,7 @@ Les versions suivent le numéro affiché dans l'application (pastille en haut à
 
 - **Leçon 12** (15 décembre) : « Presentatioun-4 ». Dire son métier sans article (Hien ass Kach, Si ass Pilotin), dire où l'on travaille selon le lieu (an / am, op / um, bei / beim, sans article devant un nom d'entreprise), préciser bâtiment, étage et service, sech këmmeren ëm, et les souhaits de fin d'année (Ech wënschen Iech / dir …).
 - **Trente et un mots ajoutés au vocabulaire général** (v502 à v532) : 15 métiers, 12 lieux de travail, Beruff, Aufgab, këmmeren, Rutsch. Existence et genre contrôlés dans le LOD (lod.lu), sauf « Lëtzebuergeschproff » (absent du LOD, forme du document conservée dans les phrases).
-- Règle du n appliquée aux phrases : e schéine Chrëschtdag, e gudde Rutsch, ech si Lëtzebuergeschproff, ech këmmere mech.
+- Formes du document conservées pour « e schéinen Chrëschtdag », « e gudden Rutsch », « Ech sinn Lëtzebuergeschproff » et « Ech këmmeren mech ».
 - Le tableau de recherche vide de la fiche (métiers de l'ACD) n'est pas repris.
 
 ## 1.51.0 — Cours : leçons 10 et 11 (domicile, travail, parler de soi)

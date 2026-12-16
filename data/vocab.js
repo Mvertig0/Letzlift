@@ -372,7 +372,7 @@ const VOCAB = [
 
   // --- divers utiles ---
   {id:'v290', lu:'Iddi', fr:'idée', sentence:'Ech hunn eng gutt ___.', sentenceFr:'J\'ai une bonne idée.', cat:'Divers', g:'f'},
-  {id:'v291', lu:'Grond', fr:'raison', sentence:'Et gëtt e gudde ___ dofir.', sentenceFr:'Il y a une bonne raison à cela.', cat:'Divers', g:'m'},
+  {id:'v291', lu:'Grond', fr:'raison', sentence:'Et gëtt e gudden ___ dofir.', sentenceFr:'Il y a une bonne raison à cela.', cat:'Divers', g:'m'},
   {id:'v292', lu:'Fro', fr:'question', sentence:'Ech hunn nach eng ___.', sentenceFr:'J\'ai encore une question.', cat:'Divers', g:'f'},
   {id:'v293', lu:'Äntwert', fr:'réponse', sentence:'Ech waarden nach op eng ___.', sentenceFr:'J\'attends encore une réponse.', cat:'Divers', g:'f'},
   {id:'v294', lu:'Problem', fr:'problème', sentence:'Mir hunn e klengt ___.', sentenceFr:'Nous avons un petit problème.', cat:'Divers', g:'m'},
@@ -615,5 +615,5 @@ const VOCAB = [
   {id:'v529', lu:"Beruff", fr:"métier, profession", sentence:"Wat sidd Dir vu ___?", sentenceFr:"Quel est votre métier ?", cat:'Divers', g:'m'},
   {id:'v530', lu:"Aufgab", fr:"tâche, mission", sentence:"Meng ___ ass interessant.", sentenceFr:"Ma tâche est intéressante.", cat:'Divers', g:'f'},
   {id:'v531', lu:"këmmeren", fr:"s'occuper de (sech këmmeren ëm)", sentence:"Mir ___ eis ëm d'Coursen.", sentenceFr:"Nous nous occupons des cours.", cat:'Verbes'},
-  {id:'v532', lu:"Rutsch", fr:"passage (e gudden Rutsch = bonne année)", sentence:"Ech wënschen Iech e gudde ___.", sentenceFr:"Je vous souhaite une bonne année.", cat:'Divers', g:'m'},
+  {id:'v532', lu:"Rutsch", fr:"passage (e gudden Rutsch = bonne année)", sentence:"Ech wënschen Iech e gudden ___.", sentenceFr:"Je vous souhaite une bonne année.", cat:'Divers', g:'m'},
 ];
