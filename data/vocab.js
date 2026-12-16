@@ -372,7 +372,7 @@ const VOCAB = [
 
   // --- divers utiles ---
   {id:'v290', lu:'Iddi', fr:'idée', sentence:'Ech hunn eng gutt ___.', sentenceFr:'J\'ai une bonne idée.', cat:'Divers', g:'f'},
-  {id:'v291', lu:'Grond', fr:'raison', sentence:'Et gëtt e gudden ___ dofir.', sentenceFr:'Il y a une bonne raison à cela.', cat:'Divers', g:'m'},
+  {id:'v291', lu:'Grond', fr:'raison', sentence:'Et gëtt e gudde ___ dofir.', sentenceFr:'Il y a une bonne raison à cela.', cat:'Divers', g:'m'},
   {id:'v292', lu:'Fro', fr:'question', sentence:'Ech hunn nach eng ___.', sentenceFr:'J\'ai encore une question.', cat:'Divers', g:'f'},
   {id:'v293', lu:'Äntwert', fr:'réponse', sentence:'Ech waarden nach op eng ___.', sentenceFr:'J\'attends encore une réponse.', cat:'Divers', g:'f'},
   {id:'v294', lu:'Problem', fr:'problème', sentence:'Mir hunn e klengt ___.', sentenceFr:'Nous avons un petit problème.', cat:'Divers', g:'m'},
